@@ -1,0 +1,34 @@
+public class 2PCWMW{
+	public static void find(ArrayList<Integer>list){
+		int maxwater=0;
+		int lp=0;
+		int rp=list.size()-1;
+		while(lp<rp){
+			int ht=Math.min(list.get(lp),list.get(rp));
+			int wt=rp-lp;
+			int currwater=ht*wt;
+			maxwater=Math.max(maxwater,currwater);
+			if(list.get(lp)<list.get(rp)){
+				lp++;
+			}
+			else{
+				rp--;
+			}
+		}
+	}
+	public static void main(String args[]){
+		ArrayList<Integer>list=new ArrayList<>();
+		list.add(1);
+		list.add(8);
+		list.add(6);
+		list.add(2);
+		list.add(5);
+		list.add(4);
+		list.add(8);
+		list.add(3);
+		list.add(7);
+		System.out.println(find(list));
+	}
+
+}
+		
