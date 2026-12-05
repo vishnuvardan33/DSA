@@ -15,8 +15,7 @@ public class PrintLL {
         list.addLast(6);
         list.add(2, 1);
         //list.remove(3);
-        //list.removeFirst();
-        //list.removeLast();
+        
         list.set(2, 10);
 
         System.out.println("Linked List:");
