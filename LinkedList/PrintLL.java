@@ -14,7 +14,7 @@ public class PrintLL {
         list.addFirst(0);
         list.addLast(6);
         list.add(2, 1);
-        //list.remove(3);
+    
         
         list.set(2, 10);
 
