@@ -3,7 +3,7 @@ class checkArray {
 
     public static void main(String[] args) {
         int[] arr = {4, 5, 1, 2, 3};
-        //
+        
         int n = arr.length;
         for (int i = 1; i < arr.length; i++) {
             if (arr[i] > arr[i - 1] && arr[i - 1] < arr[n - 1]) {
