@@ -5,7 +5,7 @@ public class ContainerWMW {
 
     public static int StoreWater(ArrayList<Integer> height) {
         int maxwater = 0;
-        //brute force approach
+        // brute force
         for (int i = 0; i < height.size(); i++) {
             for (int j = i + 1; j < height.size(); j++) {
                 int ht = Math.min(height.get(i), height.get(j));
