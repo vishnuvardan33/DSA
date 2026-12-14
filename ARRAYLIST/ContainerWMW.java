@@ -27,7 +27,7 @@ public class ContainerWMW {
         height.add(4);
         height.add(8);
         height.add(3);
-        height.add(7);
+        
         System.out.println(StoreWater(height));
     }
 }
